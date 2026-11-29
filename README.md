@@ -4,12 +4,14 @@ Aspiring **software engineer** from Greece, learning to code one project at a ti
 
 - 🐍 Learning **Python** with Harvard's **CS50P**
 - 🌐 Building with **HTML, CSS and JavaScript**
-- 🧩 Shipped my first browser extension: **[Focus Session](https://github.com/toni-zisos/focus-session)**
+- 🧩 Shipped my first browser extension: **[Focus Session](https://github.com/toni-zisos/focus-session)**: live on Chrome Web Store and Firefox Add-ons
 - 🎯 Goal: become a software engineer
 
 ### Featured project
 
-**[Focus Session](https://github.com/toni-zisos/focus-session)**: a focus timer for Chrome and Brave in 4 styles (Orbit Nova, Classic, Pulse, Sprout), with a real-time clock, notifications and a forest that grows with every completed session.
+**[Focus Session](https://github.com/toni-zisos/focus-session)**: a focus timer for Chrome, Brave and Firefox in 4 styles (Orbit Nova, Classic, Pulse, Sprout), with a real-time clock, notifications and a forest that grows with every completed session.
+
+[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/focus-session/anockleojhpmfeagebgiinobigekcfko) [![Firefox Add-ons](https://img.shields.io/badge/Firefox_Add--ons-Install-FF7139?logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/focus-session/)
 
 `JavaScript` · `CSS` · `HTML` · `Chrome Extensions (Manifest V3)` · `SVG`
 
