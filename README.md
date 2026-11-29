@@ -13,7 +13,7 @@ Aspiring **software engineer** from Greece, learning to code one project at a ti
 
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/focus-session/anockleojhpmfeagebgiinobigekcfko) [![Firefox Add-ons](https://img.shields.io/badge/Firefox_Add--ons-Install-FF7139?logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/focus-session/)
 
-`JavaScript` · `CSS` · `HTML` · `Chrome Extensions (Manifest V3)` · `SVG`
+`JavaScript` · `CSS` · `HTML` · `Browser Extensions (Manifest V3)` · `SVG`
 
 ### Tech I'm learning
 
