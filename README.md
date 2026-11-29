@@ -2,6 +2,8 @@
 
 Aspiring **software engineer** from Greece, learning to code one project at a time.
 
+🌐 **Portfolio:** [toni-zisos.github.io](https://toni-zisos.github.io)
+
 - 🐍 Learning **Python** with Harvard's **CS50P**
 - 🌐 Building with **HTML, CSS and JavaScript**
 - 🧩 Shipped my first browser extension: **[Focus Session](https://github.com/toni-zisos/focus-session)**: live on Chrome Web Store and Firefox Add-ons
