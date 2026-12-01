@@ -2,7 +2,7 @@
 
 Aspiring **software engineer** from Greece, learning to code one project at a time.
 
-🌐 **Portfolio:** [toni-zisos.github.io](https://toni-zisos.github.io)
+🌐 **Portfolio:** [toni-zisos.github.io](https://toni-zisos.github.io)  · 💼 **LinkedIn:** [linkedin.com/in/toni-zisos](https://www.linkedin.com/in/toni-zisos)
 
 - 🐍 Learning **Python** with Harvard's **CS50P**
 - 🌐 Building with **HTML, CSS and JavaScript**
