@@ -12,7 +12,7 @@ Aspiring **software engineer** from Greece, learning to code one project at a ti
 
 ### Featured projects
 
-**[Focus Session](https://github.com/toni-zisos/focus-session)**: a focus timer for Chrome, Brave and Firefox in 4 styles (Orbit Nova, Classic, Pulse, Sprout), with a real-time clock, notifications and a forest that grows with every completed session.
+**[Focus Session](https://github.com/toni-zisos/focus-session)**: a focus timer for Chrome, Brave and Firefox in 5 styles (Orbit Nova, Classic, Pulse, Sprout, Ocean), with Pomodoro mode, notes, a real-time clock, notifications and a forest that grows with every completed session.
 
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/focus-session/anockleojhpmfeagebgiinobigekcfko) [![Firefox Add-ons](https://img.shields.io/badge/Firefox_Add--ons-Install-FF7139?logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/focus-session/)
 
@@ -36,6 +36,6 @@ Aspiring **software engineer** from Greece, learning to code one project at a ti
 ### What's next
 
 - Finishing **CS50P**
-- Version 1.1 of Focus Session: more styles and settings
+- Version 1.3 of Focus Session: statistics, a daily goal and more styles
 - A new browser extension
 - Improving ShiftPay with feedback from real users
