@@ -7,15 +7,22 @@ Aspiring **software engineer** from Greece, learning to code one project at a ti
 - 🐍 Learning **Python** with Harvard's **CS50P**
 - 🌐 Building with **HTML, CSS and JavaScript**
 - 🧩 Shipped my first browser extension: **[Focus Session](https://github.com/toni-zisos/focus-session)**: live on Chrome Web Store and Firefox Add-ons
+- 💶 Built **[ShiftPay](https://github.com/toni-zisos/shiftpay)**: a pay calculator for shift workers in Greece
 - 🎯 Goal: become a software engineer
 
-### Featured project
+### Featured projects
 
 **[Focus Session](https://github.com/toni-zisos/focus-session)**: a focus timer for Chrome, Brave and Firefox in 4 styles (Orbit Nova, Classic, Pulse, Sprout), with a real-time clock, notifications and a forest that grows with every completed session.
 
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/focus-session/anockleojhpmfeagebgiinobigekcfko) [![Firefox Add-ons](https://img.shields.io/badge/Firefox_Add--ons-Install-FF7139?logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/focus-session/)
 
 `JavaScript` · `CSS` · `HTML` · `Browser Extensions (Manifest V3)` · `SVG`
+
+**[ShiftPay](https://github.com/toni-zisos/shiftpay)**: a shift and pay calculator for workers in Greece, based on Greek labour law. Sundays and holidays, night shifts, overtime, payslip check and Excel export. Installs on any phone and works offline.
+
+[![Open ShiftPay](https://img.shields.io/badge/Open-ShiftPay-2ea44f)](https://toni-zisos.github.io/shiftpay/)
+
+`JavaScript` · `CSS` · `HTML` · `PWA` · `Python`
 
 ### Tech I'm learning
 
@@ -31,3 +38,4 @@ Aspiring **software engineer** from Greece, learning to code one project at a ti
 - Finishing **CS50P**
 - Version 1.1 of Focus Session: more styles and settings
 - A new browser extension
+- Improving ShiftPay with feedback from real users
